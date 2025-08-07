@@ -1,0 +1,13 @@
+<div class="rani-container">
+    <h2>RANI</h2>
+    <button class="receive-btn" (click)="receive()">Receive</button>
+
+    <div class="message-area">
+        <h3>{{receiveMsg}}</h3>
+    </div>
+
+    <div class="bottom-section">
+        <input type="text" [(ngModel)]="raniMsg" placeholder="input">
+        <button (click)="send()">Send</button>
+    </div>
+</div>

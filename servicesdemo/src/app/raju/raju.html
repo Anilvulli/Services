@@ -1,0 +1,13 @@
+<div class="raju-container">
+    <h2>RAJU</h2>
+    <button class="receive-btn" (click)="receive1()">Receive</button>
+    
+    <div class="message-area">
+        <h3>{{receiveMsg1}}</h3>
+    </div>
+
+    <div class="bottom-section">
+        <input type="text" [(ngModel)]="rajuMsg" placeholder="input">
+        <button (click)="send()">Send</button>
+    </div>
+</div>
